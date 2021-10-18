@@ -7,6 +7,12 @@ Samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og uppl
 - [The Internet of Things (IOT ) for Beginners](http://www.steves-internet-guide.com/internet-of-things/)
 - All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)
 
+#### Dæmi um IoT verkefni
+
+- [Instructables IOT](https://www.instructables.com/howto/iot/)
+- [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot)
+- [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
+
 ---
 
 ### IoT samskipti

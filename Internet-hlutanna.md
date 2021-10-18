@@ -1,11 +1,9 @@
 _Í vinnslu_
 
-## Internet hlutanna (IoT)
-Samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
+Internet hlutanna (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
+Dæmi um IoT [myndband (2 mín)](https://youtu.be/uEsKZGOxNKw) og [vefgrein](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c). 
 
-- [What is “Internet Of Things”(IOT)? Absolute Beginners](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c)
-- [The Internet of Things (IOT ) for Beginners](http://www.steves-internet-guide.com/internet-of-things/)
-- All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)
+- Ítarleg kynning á IoT, [All the Internet of Things (Video Series)](https://www.digikey.com/en/resources/iot-resource-center/videos)
 
 #### Dæmi um IoT verkefni
 
@@ -16,13 +14,11 @@ Samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og uppl
 ---
 
 ### IoT samskipti
-Internet of Things connectivity options vary in power consumption, range, reliability, bandwidth, cost and scalability capabilities. 
-Some options require a specific environment, for example, closed space with little electromagnetic interference, and are absolutely useless in other environments like underground or outdoors.
+Internet hlutanna samskipti eru mismunandi miðað við þarfir; orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði. Sjá nánar [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies)
 
-- Short-range connectivity: WiFi, Bluetooth, mesh networks, Ethernet.
-- Long-range connectivity: Cellular, LPWAN, Satellite.
-- Other options: NFC, RFID.
+- Stuttar vegalengdir: WiFi, Bluetooth, mesh networks, Ethernet.
+- Langar vegalengdir: Cellular, LPWAN, Satellite.
+- Aðrir möguleikar: NFC, RFID.
 
-Sjá nánar vefgrein: [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies)
 
 ---

@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-* [Kennsluáætlun]()
+* Kennsluáætlun
 * [Raspberry Pi](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)
 * [Stýrikerfi](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)
 * [GPIO](https://github.com/VESM3/IOT/wiki/GPIO)

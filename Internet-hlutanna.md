@@ -1,6 +1,6 @@
 
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
-Dæmi um IoT í umhverfinu [myndband](https://youtu.be/uEsKZGOxNKw) og [vefgrein](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c). 
+Dæmi um [IoT (2 mín)](https://youtu.be/uEsKZGOxNKw) og nánar um [IoT (vefgrein)](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c). 
 
 <!--
  [Ítarleg umfjöllun um IoT (myndbönd)](https://www.digikey.com/en/resources/iot-resource-center/videos).
@@ -14,7 +14,7 @@ Dæmi um IoT í umhverfinu [myndband](https://youtu.be/uEsKZGOxNKw) og [vefgrein
 
 <!--
 
-### Sagan
+### IoT
 The term 'Internet of Things' was coined by Kevin Ashton in 1999, to refer to connecting the Internet to the physical world via sensors. Since then, the term has been used to describe any device that interacts with the physical world around it, either by gathering data from sensors, or providing real-world interactions via actuators (devices that do something like turn on a switch or light an LED), generally connected to other devices or the Internet.
 
 - **Sensors** gather information from the world, such as measuring speed, temperature or location.

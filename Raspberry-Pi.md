@@ -22,7 +22,7 @@ Python er aðalforritunarmálið sem notast er við (á Linux) en hægt er að n
 - Pins: Run mode, unpopulated; RCA composite, unpopulated
 - Camera Serial Interface (CSI)
 
-![RPiZeroW](https://github.com/VESM3/V21/blob/master/Myndir/RpiZeroW.jpeg)
+![RPiZeroW](https://github.com/VESM3/IOT/blob/main/Myndir/RpiZeroW.jpeg)
 
 Nánari hardware upplýsingar um [RPi zero W](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-zero-w)
 
@@ -48,7 +48,7 @@ Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minn
 
 <br>
 
-![Raspberry Pi 4 Tech Specs](https://github.com/GunnarThorunnarson/VESM2CU/blob/master/myndir/Raspberry%20Pi%204%20Tech%20Specs.png)
+![Raspberry Pi 4 Tech Specs](https://github.com/VESM3/IOT/blob/main/Myndir/RPi4.png)
 
 
 #### Warnings and safety 

@@ -65,11 +65,10 @@ Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minn
 ---
 -->
 
-### Samanburður
+### Samanburður á RPi og Arduino
 
 * [Munurinn á Arduino og RaspberryPi (5 mín)](https://www.youtube.com/watch?v=7vhvnaWUZjE)
+* [When to Use Arduino vs Raspberry Pi](https://roboticsbackend.com/when-to-use-arduino-vs-raspberry-pi/)
 * [Raspberry Pi 4, 3A+, Zero W - specs, benchmarks & thermal tests](https://magpi.raspberrypi.com/articles/raspberry-pi-specs-benchmarks)
-
-
 
 

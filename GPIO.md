@@ -29,7 +29,7 @@
 #### GPIO söfn
 
 * [RPi.GPIO (python)](https://sourceforge.net/p/raspberry-gpio-python/wiki/Examples/)
-* [GPIOZero (python)](https://www.raspberrypi.org/documentation/usage/gpio/python/)
+* [GPIOZero (python)](https://www.raspberrypi.com/documentation/computers/os.html#gpio-in-python)
 
 ---
 

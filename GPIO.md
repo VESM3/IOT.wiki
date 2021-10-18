@@ -1,7 +1,7 @@
 ## General purpose input output (GPIO)
 * [GPIO and the 40-pin Header](https://www.raspberrypi.com/documentation/computers/os.html#gpio-and-the-40-pin-header)
+* [Gagnvirkt GPIO yfirlit](https://pinout.xyz/pinout/pin7_gpio4)
 * [Pins – Complete Practical Guide](https://roboticsbackend.com/raspberry-pi-3-pins/#:~:text=All%20GPIOs%20work%20at%203.3V.&text=In%20this%20case%2C%20no%20problem,signals%2C%20everything%20should%20be%20alright.)
-* [Gagnvirktt GPIO](https://pinout.xyz/pinout/pin7_gpio4)
 
 ### Helstu upplýsingar
 

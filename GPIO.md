@@ -16,7 +16,6 @@
 
 ![Pi4 GPIO Pinout](https://github.com/VESM3/H20/blob/master/Myndir/GPIO-Pinout.png)
 
-
 ### Varúð!
 
 -  Ekki tengja jörð (GND) beint í pinna með straum (3.3V/5V) og öfugt, þannig **skemmir þú Raspberry Pi**

@@ -1,4 +1,3 @@
-_Í vinnslu_
 
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
 Dæmi um IoT í umhverfinu [myndband](https://youtu.be/uEsKZGOxNKw) og [vefgrein](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c). 

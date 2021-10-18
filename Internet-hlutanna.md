@@ -1,7 +1,7 @@
 _Í vinnslu_
 
 ## Internet hlutanna (IoT)
-> Samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
+Samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
 
 - [What is “Internet Of Things”(IOT)? Absolute Beginners](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c)
 - [The Internet of Things (IOT ) for Beginners](http://www.steves-internet-guide.com/internet-of-things/)

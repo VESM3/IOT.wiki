@@ -3,7 +3,7 @@
 * [Pins – Complete Practical Guide](https://roboticsbackend.com/raspberry-pi-3-pins/#:~:text=All%20GPIOs%20work%20at%203.3V.&text=In%20this%20case%2C%20no%20problem,signals%2C%20everything%20should%20be%20alright.)
 * [Gagnvirktt GPIO](https://pinout.xyz/pinout/pin7_gpio4)
 
-### Helstu atriðin
+#### Helstu atriðin
 
 - Allir pinnar vinna á **3.3V** í samskiptum. 
 - Broadcom númer (BCM) eru formleg heiti á GPIO pinnum, önnur nafnakerfi eru stundum einnig notuð t.d. BOARD. 

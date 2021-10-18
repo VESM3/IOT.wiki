@@ -8,7 +8,7 @@
 
 
 
-#### Tímaverkefni 
+#### Verkefni 
 
 * [Tímaverkefni 1](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni1.md)
 * [Tímaverkefni 2]()

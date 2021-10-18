@@ -10,7 +10,8 @@
 - 40 digital pinnar, geta verið stilltir sem input (sjálfgefið) eða output.
 - Raspberry Pi hefur enga analog input pinna (hægt að nota ADC converter)
 - GPIO pinnar hafa ýmist pull-ups viðnám 3V3 enabled eða hafa pull-downs í 0V enabled. 
-- Allir pinnar hafa möguleika á að vera notaðir sem e. software PWM (pulse-width modulation), sumir pinnar hafa hardware PWM getu.
+- Allir pinnar hafa möguleika á að vera notaðir sem e. software PWM (pulse-width modulation), 
+- Hardware PWM eru á GPIO12, GPIO13, GPIO18, GPIO19, en bara tveir í einu (samnýta portin)
 - Interfaces möguleikar: I2C, SPI, Serial, PWM. 
 
 ![Pi4 GPIO Pinout](https://github.com/VESM3/H20/blob/master/Myndir/GPIO-Pinout.png)

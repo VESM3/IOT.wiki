@@ -1,7 +1,7 @@
 ### General purpose input output (GPIO)
 
 - Broadcom númer (BCM) eru formleg heiti á GPIO pinnum, önnur nafnakerfi eru einnig notuð t.d. BOARD. 
-- 40 digital pinnar, geta verið stilltir sem input (sjálfgefið) eða output, vinna á 3.3V í samskiptum. 
+- 40 digital pinnar, geta verið stilltir sem input (sjálfgefið) eða output, vinna á **3.3V** í samskiptum. 
 - Raspberry Pi hefur enga analog input pinna (hægt að nota ADC converter)
 - GPIO pinnar hafa ýmist pull-ups viðnám 3V3 enabled eða hafa pull-downs í 0V enabled. Sjá bls. 98 í [BCM2711 datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0.pdf) 
 - Allir pinnar hafa möguleika  á að vera notaðir sem e. software PWM (pulse-width modulation), sumir pinnar hafa hardware PWM getu.

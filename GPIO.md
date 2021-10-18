@@ -1,17 +1,19 @@
 ### General purpose input output (GPIO)
+* [GPIO and the 40-pin Header](https://www.raspberrypi.com/documentation/computers/os.html#gpio-and-the-40-pin-header)
+* [Pins – Complete Practical Guide](https://roboticsbackend.com/raspberry-pi-3-pins/#:~:text=All%20GPIOs%20work%20at%203.3V.&text=In%20this%20case%2C%20no%20problem,signals%2C%20everything%20should%20be%20alright.)
+* [Gagnvirktt GPIO](https://pinout.xyz/pinout/pin7_gpio4)
 
-- Broadcom númer (BCM) eru formleg heiti á GPIO pinnum, önnur nafnakerfi eru einnig notuð t.d. BOARD. 
-- 40 digital pinnar, geta verið stilltir sem input (sjálfgefið) eða output, vinna á **3.3V** í samskiptum. 
+#### Helstu atriðin
+
+- Allir pinnar vinna á **3.3V** í samskiptum. 
+- Broadcom númer (BCM) eru formleg heiti á GPIO pinnum, önnur nafnakerfi eru stundum einnig notuð t.d. BOARD. 
+- 40 digital pinnar, geta verið stilltir sem input (sjálfgefið) eða output.
 - Raspberry Pi hefur enga analog input pinna (hægt að nota ADC converter)
-- GPIO pinnar hafa ýmist pull-ups viðnám 3V3 enabled eða hafa pull-downs í 0V enabled. Sjá bls. 98 í [BCM2711 datasheet](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2711/rpi_DATA_2711_1p0.pdf) 
-- Allir pinnar hafa möguleika  á að vera notaðir sem e. software PWM (pulse-width modulation), sumir pinnar hafa hardware PWM getu.
+- GPIO pinnar hafa ýmist pull-ups viðnám 3V3 enabled eða hafa pull-downs í 0V enabled. 
+- Allir pinnar hafa möguleika á að vera notaðir sem e. software PWM (pulse-width modulation), sumir pinnar hafa hardware PWM getu.
 - Interfaces möguleikar: I2C, SPI, Serial, PWM. 
 
 ![Pi4 GPIO Pinout](https://github.com/VESM3/H20/blob/master/Myndir/GPIO-Pinout.png)
-
-* [GPIO](https://www.raspberrypi.org/documentation/usage/gpio/)
-* [Raspberry Pi 4 Pins – Complete Practical Guide](https://roboticsbackend.com/raspberry-pi-3-pins/#:~:text=All%20GPIOs%20work%20at%203.3V.&text=In%20this%20case%2C%20no%20problem,signals%2C%20everything%20should%20be%20alright.)
-* [gagnvirkt GPIO kort](https://pinout.xyz/pinout/pin7_gpio4)
 
 ---
 

@@ -1,1 +1,1 @@
-[Kennsluáætlun H21-2 (pdf)]()
+[Kennsluáætlun H21-2 (pdf)](https://github.com/VESM3/IOT/blob/main/VESM2V%C3%9E05CU_H21-2.pdf)

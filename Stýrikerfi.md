@@ -18,7 +18,8 @@ Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.
 ### Að tengjast Raspberry Pi
 
 - [Þráðlaus tenging](https://www.raspberrypi.org/documentation/remote-access/)
-- [Wifi heima og skóli](https://github.com/VESM3/H20/blob/master/wifi.md)
+- [How to SSH into a Raspberry Pi [Beginner’s Tip]](https://itsfoss.com/ssh-into-raspberry/)
+- [Wifi Stilling heima og skóli](https://github.com/VESM3/H20/blob/master/wifi.md)
 -  VNC client (algengt vandamál): [How to Fix Raspberry Pi's 'Cannot Currently Show the Desktop' Error](https://www.tomshardware.com/how-to/fix-cannot-currently-show-desktop-error-raspberry-pi)
 
 <!--

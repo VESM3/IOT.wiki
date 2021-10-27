@@ -1,4 +1,4 @@
-## RFID
+### RFID
 
 [RFID](https://en.wikipedia.org/wiki/Radio-frequency_identification) stands for Radio Frequency Identification. RFID technology employs 2-way radio transmitter-receivers to identify and track tags associated with objects. It is a power-efficient technology that implies using RFID tags and a system of readers that enable communication. There’s a great range of RFID tags in form, size and application. Sjá hér kynningu [(myndband)](https://learn.adafruit.com/collins-lab-rfid). Hér eru nokkur [NFC/RFID íhlutir](https://www.adafruit.com/category/55).
 
@@ -7,7 +7,7 @@
 
 ---
 
-## NFC
+### NFC
 
 [NFC](https://en.wikipedia.org/wiki/Near-field_communication) (Near Field Communications) is a way for two devices very close to each other to communicate. Sort of like a very short range bluetooth that doesn't require authentication. It is an extension of RFID, so anything you can do with RFID you can do with NFC. Because it can read and write tags, you can always just use this for RFID-tag projects. Sjá nánar um NFC og RFID í [Connectivity of the Internet of Things](https://learn.sparkfun.com/tutorials/connectivity-of-the-internet-of-things/rfid-and-nfc) vefgrein.
 

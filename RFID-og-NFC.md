@@ -4,6 +4,9 @@
 - **Active** RFID tags has its own battery and can continuously send small portions of data to a reader
 - **Passive** RFID tags activate only when a reader pings them. 
 
+
+Dæmi um [RFID verkefni](https://www.instructables.com/howto/rfid/) 
+
 ---
 
 ### NFC
@@ -16,8 +19,5 @@ NFC has two types of devices (one thing to note is that, in NFC, the device can 
 - **Target:** This is the device that receives the information from the initiator. The target can either be passive (in the case of simple NFC tags) or active for peer to peer communication, such as in smartphones.
 
 
-#### RFID/NFC verkefni:
-
-- [Instructables NFC](https://www.instructables.com/howto/nfc/)
-- [Adafruit](https://learn.adafruit.com/category/rfid-slash-nfc)
+Dæmi um [NFC verkefni](https://www.instructables.com/howto/nfc/)
 

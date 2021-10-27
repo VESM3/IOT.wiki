@@ -5,6 +5,7 @@
 1. [Raspberry Pi](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)
 1. [Stýrikerfi](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)
 1. [GPIO](https://github.com/VESM3/IOT/wiki/GPIO)
+1. [RFID og NFC](https://github.com/VESM3/IOT/wiki/RFID-og-NFC)
 
 
 

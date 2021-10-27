@@ -22,6 +22,25 @@ Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.
 - [Wifi Stilling heima og skóli](https://github.com/VESM3/H20/blob/master/wifi.md)
 -  VNC client (algengt vandamál): [How to Fix Raspberry Pi's 'Cannot Currently Show the Desktop' Error](https://www.tomshardware.com/how-to/fix-cannot-currently-show-desktop-error-raspberry-pi)
 
+---
+
+### Að finna IP addressu á RPi
+- In most cases your Raspberry Pi will be assigned a local IP address which looks like 192.168.x.x or 10.x.x.x
+- in terminal/cmd `ping raspberrypi.local` or `hostname -I`
+- [How to Find IP Address in Linux Command Line](https://linuxhandbook.com/find-ip-address/)
+
+<!--
+- [Advanced IP scanner forrit](https://www.advanced-ip-scanner.com/)
+- Aðrar leiðir; í cmd `sudo arp -a`, með nmap `sudo nmap -sn 192.168.1.0/24`, FRING (android app) 
+-->
+
+---
+
+### Linux skipanir 
+
+* [Basic Linux Commands for Beginners](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
+* [Using Linux](https://www.raspberrypi.com/documentation/computers/using_linux.html)
+
 <!--
 #### 2. SSH (terminal)
 - If you don't need access to a graphical user interface (GUI)
@@ -36,26 +55,4 @@ Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.
      
 #### 4. Headless uppsetning, öll skrefin (Wifi, SSH og VNC)
 - [Connecting a Raspberry Pi to a Laptop Display](https://spin.atomicobject.com/2019/06/09/raspberry-pi-laptop-display/)
--->
-
-
----
-
-### Að finna IP addressu á RPi
-- In most cases your Raspberry Pi will be assigned a local IP address which looks like 192.168.x.x or 10.x.x.x
-- in terminal/cmd `ping raspberrypi.local` or `hostname -I`
-- [How to Find IP Address in Linux Command Line](https://linuxhandbook.com/find-ip-address/)
-
-
-<!--
-- [Advanced IP scanner forrit](https://www.advanced-ip-scanner.com/)
-- Aðrar leiðir; í cmd `sudo arp -a`, með nmap `sudo nmap -sn 192.168.1.0/24`, FRING (android app) 
--->
-
-
-<!--
-### Linux skipanir 
-
-* [Basic Linux Commands for Beginners](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
-* [Using Linux](https://www.raspberrypi.com/documentation/computers/using_linux.html)
 -->

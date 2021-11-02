@@ -14,7 +14,7 @@
 - Hardware PWM eru á GPIO12, GPIO13, GPIO18, GPIO19, en bara tveir í einu (samnýta portin)
 - Interfaces möguleikar: I2C, SPI, Serial, PWM. 
 
-![Pi4 GPIO Pinout](https://github.com/VESM3/H20/blob/master/Myndir/GPIO-Pinout.png)
+![Pi4 GPIO Pinout](https://github.com/VESM3/IOT/blob/main/Myndir/GPIO-Pinout.png)
 
 ### Varúð!
 

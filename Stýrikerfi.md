@@ -25,14 +25,13 @@ Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.
 ---
 
 ### Að finna IP addressu á RPi
-- In most cases your Raspberry Pi will be assigned a local IP address which looks like 192.168.x.x or 10.x.x.x
-- in terminal/cmd `ping raspberrypi.local` or `hostname -I`
-- [How to Find IP Address in Linux Command Line](https://linuxhandbook.com/find-ip-address/)
+[How to Find IP Address in Linux Command Line](https://linuxhandbook.com/find-ip-address/). In most cases your Raspberry Pi will be assigned a local IP address which looks like 192.168.x.x or 10.x.x.x
 
-<!--
-- [Advanced IP scanner forrit](https://www.advanced-ip-scanner.com/)
-- Aðrar leiðir; í cmd `sudo arp -a`, með nmap `sudo nmap -sn 192.168.1.0/24`, FRING (android app) 
--->
+- in terminal `ping raspberrypi.local` or `hostname -I`
+- Í terminal `sudo arp -a`
+- with nmap `sudo nmap -sn 192.168.1.0/24` or `sudo nmap -sn 10.11.44.0/22` 
+- [Advanced IP scanner](https://www.advanced-ip-scanner.com/), 10.11.44.0/22 fyrir wifi Taekniskolinn.
+- FRING (android app) 
 
 ---
 

@@ -40,6 +40,13 @@ Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.
 * [Basic Linux Commands for Beginners](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
 * [Using Linux](https://www.raspberrypi.com/documentation/computers/using_linux.html)
 
+---
+
+### Python og RPi söfn
+- passaðu þig á á `pip` og `pip3` við viljum helst nota python3 þegar það er hægt (stundum eru söfn aðeins gerð fyrir `python2`)
+- `pip list` til að sjá lista af söfnum
+
+
 <!--
 #### 2. SSH (terminal)
 - If you don't need access to a graphical user interface (GUI)

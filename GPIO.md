@@ -26,7 +26,7 @@
 
 ### GPIO söfn
 
-* [GPI Zero](https://gpiozero.readthedocs.io/en/stable/)
+* [GPIO Zero](https://gpiozero.readthedocs.io/en/stable/)
 * [RPi.GPIO](https://sourceforge.net/p/raspberry-gpio-python/wiki/Examples/)
 
 ---

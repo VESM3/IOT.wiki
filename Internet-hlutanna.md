@@ -36,7 +36,9 @@ Internet hlutanna samskipti eru mismunandi miðað við þarfir; orkunotkun, fja
 ---
 
 ### IoT devices and MQTT
-From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. Data gathered from sensors and sent to the cloud is called telemetry.
+From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
+
+> Data gathered from sensors and sent to the cloud is called telemetry.
 
 MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. 
 

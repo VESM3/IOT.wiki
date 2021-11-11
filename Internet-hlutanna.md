@@ -1,6 +1,6 @@
 
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
-Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c)(vefgrein) 
+Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) 
 
 <!-- og [ítarlegri umfjöllun um IoT](https://www.digikey.com/en/resources/iot-resource-center/videos)(myndbönd). -->
 
@@ -33,3 +33,13 @@ Internet hlutanna samskipti eru mismunandi miðað við þarfir; orkunotkun, fja
 - Langar vegalengdir: Cellular, LPWAN, Satellite.
 - Aðrir möguleikar: NFC, RFID.
 
+---
+
+### IoT devices and MQTT
+From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. Data gathered from sensors and sent to the cloud is called telemetry.
+
+MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. 
+
+IoT devices can receive messages from the cloud. Often the messages contain commands - that is instructions to perform an action either internally (such as reboot or update firmware), or using an actuator (such as turning on a light).
+
+---

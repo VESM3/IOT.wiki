@@ -37,7 +37,7 @@ IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotk
 
 > Data gathered from sensors and sent to the cloud is called telemetry.
 
-Telemetry is the automatic recording and transmission of data from remote or inaccessible sources to an IT system in a different location for monitoring and analysis. Telemetry data may be relayed using radio, infrared, ultrasonic, GSM, satellite or cable, depending on the application (telemetry is not only used in software development, but also in meteorology, intelligence, medicine, and other fields).
+Telemetry is the automatic recording and transmission of data from remote or inaccessible sources to an IT system in a different location for monitoring and analysis. Telemetry data may be relayed using radio, infrared, ultrasonic, GSM, satellite or cable, depending on the application (telemetry is not only used in software development, but also in meteorology, intelligence, medicine, and other fields). [What Is Telemetry? How Telemetry Works](https://stackify.com/telemetry-tutorial/)
 
 ---
 

@@ -25,7 +25,7 @@ IoT is a fast growing technology field. It is estimated that by the end of 2020,
 ---
 
 ### IoT samskipti
-Internet hlutanna samskipti eru mismunandi miðað við þarfir; orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði. Sjá nánar vefgreinina [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies)
+IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði, [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
 
 - Stuttar vegalengdir: WiFi, Bluetooth, mesh networks, Ethernet.
 - Langar vegalengdir: Cellular, LPWAN, Satellite.
@@ -33,13 +33,17 @@ Internet hlutanna samskipti eru mismunandi miðað við þarfir; orkunotkun, fja
 
 ---
 
-### IoT devices and MQTT
-From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
+### Telemetry
 
 > Data gathered from sensors and sent to the cloud is called telemetry.
 
-MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. 
+Telemetry is the automatic recording and transmission of data from remote or inaccessible sources to an IT system in a different location for monitoring and analysis. Telemetry data may be relayed using radio, infrared, ultrasonic, GSM, satellite or cable, depending on the application (telemetry is not only used in software development, but also in meteorology, intelligence, medicine, and other fields).
 
-IoT devices can receive messages from the cloud. Often the messages contain commands - that is instructions to perform an action either internally (such as reboot or update firmware), or using an actuator (such as turning on a light).
+---
+
+### IoT devices and MQTT
+From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
+
+MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. 
 
 ---

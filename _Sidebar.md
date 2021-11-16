@@ -9,7 +9,7 @@
 
 
 
-#### Verkefni 
+### Verkefni 
 
 * [Tímaverkefni 1](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni1.md)
 * [Tímaverkefni 2](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni2.md)

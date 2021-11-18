@@ -16,3 +16,6 @@
 * [Tímaverkefni 3](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni3.md)
 * [Tímaverkefni 4](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni4.md)
 * [Tímaverkefni 5](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni5.md)
+* Tímaverkefni 6 
+* [Tímaverkefni 7](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni7.md)
+* Lokaverkefni

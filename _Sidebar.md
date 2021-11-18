@@ -19,3 +19,5 @@
 * Tímaverkefni 6 
 * [Tímaverkefni 7](https://github.com/VESM3/IOT/blob/main/Verkefni/Timaverkefni7.md)
 * Tímaverkefni 8
+
+<br>

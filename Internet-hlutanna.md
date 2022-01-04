@@ -32,7 +32,7 @@ IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotk
 - Aðrir möguleikar: NFC, RFID.
 
 ---
-
+<!--
 ### Telemetry
 
 > Data gathered from sensors and sent to the cloud is called telemetry.
@@ -47,3 +47,4 @@ From gathering measurements from the sensors connected to the device, to sending
 MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. It is the most popular communication protocol for IoT devices. Others protocols include AMQP and HTTP/HTTPS.
 
 ---
+-->

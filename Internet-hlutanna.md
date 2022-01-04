@@ -22,9 +22,6 @@ IoT is a fast growing technology field. It is estimated that by the end of 2020,
 
 -->
 
----
-
-### IoT samskipti
 IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði, [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
 
 - Stuttar vegalengdir: WiFi, Bluetooth, mesh networks, Ethernet.

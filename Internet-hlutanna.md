@@ -36,12 +36,4 @@ IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotk
 
 Telemetry is the automatic recording and transmission of data from remote or inaccessible sources to an IT system in a different location for monitoring and analysis. Telemetry data may be relayed using radio, infrared, ultrasonic, GSM, satellite or cable, depending on the application (telemetry is not only used in software development, but also in meteorology, intelligence, medicine, and other fields). [What Is Telemetry? How Telemetry Works](https://stackify.com/telemetry-tutorial/)
 
----
-
-### IoT devices and MQTT
-From gathering measurements from the sensors connected to the device, to sending messages to control the actuators. IoT devices typically connect to a single cloud IoT service using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
-
-MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. It is the most popular communication protocol for IoT devices. Others protocols include AMQP and HTTP/HTTPS.
-
----
 -->

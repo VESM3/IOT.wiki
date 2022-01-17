@@ -4,9 +4,7 @@ Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-
 
 #### Dæmi um IoT verkefni
 
-- [Instructables IOT](https://www.instructables.com/howto/iot/)
-- [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot)
-- [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
+- [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og  [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
 <!--
 

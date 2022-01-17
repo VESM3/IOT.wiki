@@ -1,8 +1,6 @@
 
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
-Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) og [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos) (myndbönd). 
-
-#### Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
+Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) og [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos) (myndbönd). Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
 <!--
 

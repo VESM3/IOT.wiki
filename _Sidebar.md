@@ -2,8 +2,8 @@
 
 1. [Kennsluáætlun](https://github.com/VESM3/IOT/blob/main/VESM2V%C3%9E05CU.pdf)
 1. [Raspberry Pi](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)
-1. [Stýrikerfi og tengingar](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)
-1. [GPIO](https://github.com/VESM3/IOT/wiki/GPIO)
+1. [RPi Stýrikerfi og tengingar](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)
+1. [RPi GPIO](https://github.com/VESM3/IOT/wiki/GPIO)
 1. [Internet hlutanna (IoT)](https://github.com/VESM3/IOT/wiki/Internet-hlutanna)
 1. [MQTT](https://github.com/VESM3/IOT/wiki/MQTT)
 

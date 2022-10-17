@@ -12,7 +12,7 @@
 
 
 ### Verkefni 
-<!--
+
 * [Verkefni 1](https://github.com/VESM3/IOT/blob/main/Verkefni/Verkefni1.md)
+
 <br>
--->

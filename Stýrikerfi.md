@@ -32,7 +32,7 @@ Raspberry Pi styður mismunadi útgáfur af Linux; Raspberry Pi OS (áður kalla
 
 ### Linux skipanir 
 
-* [Basic Linux Commands for Beginners](https://maker.pro/linux/tutorial/basic-linux-commands-for-beginners)
+* [Basic Linux Commands](https://hackr.io/blog/basic-linux-commands)
 * [Using Linux](https://www.raspberrypi.com/documentation/computers/using_linux.html)
 
 ---

@@ -25,6 +25,10 @@ IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotk
 
 Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
+---
+
+Machine to machine [(M2M)](https://en.wikipedia.org/wiki/Machine_to_machine) is direct communication between devices using any communications channel, including wired and wireless. M2M derives from telemetry technology and generally refers to data exchange between various devices (usually) through the Internet without human participation. See also [IoT vs M2M](https://www.avsystem.com/blog/iot-and-m2m-what-is-the-difference/)
+
 
 <!--
 ### Telemetry

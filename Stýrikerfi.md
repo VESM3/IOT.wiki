@@ -1,8 +1,5 @@
-
-Raspberry Pi styður mismunadi útgáfur af Linux; Raspberry Pi OS (áður kallað Raspbian), OpenElec, Kodi, Ubuntu Mate, Fedora, Arch Linux sem og fleiri stýrikerfi.
-
-
 ### Uppsetning á Raspberry Pi OS
+Raspberry Pi styður mismunadi útgáfur af Linux; Raspberry Pi OS (áður kallað Raspbian), OpenElec, Kodi, Ubuntu Mate, Fedora, Arch Linux sem og fleiri stýrikerfi.
 
 Mælt er með því að byrjendur notist við [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/), sem er auðveld leið til að setja upp Raspberry Pi OS og önnur stýrikerfi á SD kort fyrir Raspberry Pi. Leiðbeiningar, [uppsetning á stýrikerfi](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-the-operating-system)
 

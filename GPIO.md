@@ -20,7 +20,6 @@
 
 -  Ekki tengja jörð (GND) beint í pinna með straum (3.3V/5V) og öfugt, þannig **skemmir þú Raspberry Pi**
 -  Ekki tengja í íhlut sem þarf mikinn straum eins og mótor, pinninn skemmist við það.
--  HAT or external circuitry should always be installed **before** attempting to power anything through these pins (ground and 5V/3.3V)
 
 ---
 

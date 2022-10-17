@@ -36,8 +36,8 @@ Raspberry Pi styður mismunadi útgáfur af Linux; Raspberry Pi OS (áður kalla
 ---
 
 ### Python og RPi söfn
-- passaðu þig á á `pip` og `pip3` við viljum helst nota python3 þegar það er hægt (stundum eru söfn aðeins gerð fyrir `python2`)
-- `pip list` til að sjá lista af söfnum
+- passaðu þig á á `pip` og `pip3`. Við notum python3 (en stundum eru söfn aðeins gerð fyrir `python2`).
+- `pip list` til að sjá lista af söfnum.
 
 
 <!--

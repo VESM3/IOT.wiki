@@ -1,8 +1,6 @@
 
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
-Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) og [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos). 
-
-IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði, [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
+Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) og [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos). IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði, [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
 
 - Stuttar vegalengdir: WiFi, Bluetooth, Radio, mesh networks, Ethernet.
 - Langar vegalengdir: Cellular, LPWAN, Satellite.

@@ -5,6 +5,7 @@
 1. [RPi Hardware](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)
 1. [RPi Stýrikerfi](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)
 1. [RPi GPIO](https://github.com/VESM3/IOT/wiki/GPIO)
+1. [ESP 32](https://github.com/VESM3/IOT/wiki/ESP32)
 1. [MQTT](https://github.com/VESM3/IOT/wiki/MQTT)
 
 <!--

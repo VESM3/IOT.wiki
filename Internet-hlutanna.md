@@ -5,14 +5,15 @@
 - Langar vegalengdir: Cellular, LPWAN, Satellite.
 
 #### IOT kerfi er samsett af þremur grunn hlutum:
-1. The Things, sensors actuators osfrv.
+1. The Things, sensors actuators etc.
 1. The Network and protocols
 1. The Platforms, Apps and services
 
 Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
+---
 
-#### Nánar um IoT:
+### Nánar um IoT:
 - [What is IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) _vefgrein_
 - [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies). _vefgrein_
 - All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)

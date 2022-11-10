@@ -1,11 +1,24 @@
 
-**Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim.
-Nánar um [IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) (vefgrein) og [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos). IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði, [Types of Internet of Things (IoT) Connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
+**Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim. IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði.
 
 - Stuttar vegalengdir: WiFi, Bluetooth, Radio, mesh networks, Ethernet.
 - Langar vegalengdir: Cellular, LPWAN, Satellite.
 
+IOT kerfi er samsett af þremur grunn hlutum:
+1. The Things, sensors actuators osfrv.
+1. The Network and protocols
+1. The Platforms, Apps and services
+
 Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
+
+
+#### Nánar um IoT:
+- [What is IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) _vefgrein_
+- [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies).
+- All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)
+  1. [Transports](https://learn.adafruit.com/alltheiot-transports)
+  1. [Protocols](https://learn.adafruit.com/alltheiot-protocols)
+  1. [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
 
 ---
 

@@ -4,7 +4,7 @@
 - Stuttar vegalengdir: WiFi, Bluetooth, Radio, mesh networks, Ethernet.
 - Langar vegalengdir: Cellular, LPWAN, Satellite.
 
-IOT kerfi er samsett af þremur grunn hlutum:
+#### IOT kerfi er samsett af þremur grunn hlutum:
 1. The Things, sensors actuators osfrv.
 1. The Network and protocols
 1. The Platforms, Apps and services

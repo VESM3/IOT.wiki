@@ -12,8 +12,8 @@
 Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
 #### Nánar um IoT:
-- [What is IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) _vefgrein_
-- [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies). _vefgrein_
+- [What is IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c)
+- [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies). 
 - All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)
   1. [Transports](https://learn.adafruit.com/alltheiot-transports)
   1. [Protocols](https://learn.adafruit.com/alltheiot-protocols)

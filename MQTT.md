@@ -40,10 +40,10 @@ MQTT is a communication protocols IoT devices can use to connect to the cloud, a
 1. Að tengjast Broker 
 2. Telemetry: Hlutur sendir gildi með JSON sniðmáti til MQTT broker (Publish telemetry).
 3. Server code / app: 
-     # code you will deploy to a cloud service as part of a larger IoT application
-     # hlustar eftir topic á MQTT Broker. (Subscribe to all or some telemetry)
-     # getur notað þessi telemetry gögn og tekið frekari ákvarðanir (process data).
-     # sendir skilaboð eða skipun á actuators (Publish commands).
+     - code you will deploy to a cloud service as part of a larger IoT application
+     - hlustar eftir topic á MQTT Broker. (Subscribe to all or some telemetry)
+     - getur notað þessi telemetry gögn og tekið frekari ákvarðanir (process data).
+     - sendir skilaboð eða skipun á actuators (Publish commands).
 4. Actuator: Hlutur Tekur við skilaboðum oftast skipunum (Subscribe to commands).
 
 ---

@@ -24,7 +24,7 @@ MQTT is a communication protocols IoT devices can use to connect to the cloud, a
 
 ### MQTT Tutorials
 
-- [IoT for beginners: MQTT](https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/4-connect-internet/README.md#introduction) og [How to Use The Paho MQTT Python Client for Beginners](http://www.steves-internet-guide.com/into-mqtt-python-client/)
+[IoT for beginners: MQTT](https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/4-connect-internet/README.md#introduction) og [How to Use The Paho MQTT Python Client for Beginners](http://www.steves-internet-guide.com/into-mqtt-python-client/)
 
 - MQTT has a single broker and multiple clients.
 - MQTT communicates over TCP/IP, different port than HTTP

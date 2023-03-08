@@ -54,13 +54,8 @@ Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minn
 #### Warnings and safety 
 
 * This product should only be connected to an external power supply rated at 5V/3A DC or 5.1V/3A DC minimum.
-* This product should be operated in a well-ventilated environment and, if used inside a case, the case should not be covered.
-* This product should be placed on a stable, flat, non-conductive surface in use and should not be contacted by conductive items
-* Do not expose to water, moisture or place on a conductive surface whilst in operation
-* Do not expose it to heat from any source; Raspberry Pi 4 Model B is designed for reliable operation at normal ambient room temperatures.
-* Take care whilst handling to avoid mechanical or electrical damage to the printed circuit board and connectors
+* This product should be operated in a well-ventilated environment.
 * Avoid handling the printed circuit board whilst it is powered and only handle by the edges to minimise the risk of electrostatic discharge damage
-* This product should not be [overclocked](https://magpi.raspberrypi.org/articles/how-to-overclock-raspberry-pi-4)
 
 ---
 

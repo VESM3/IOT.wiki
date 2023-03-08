@@ -27,7 +27,7 @@ Python er aðalforritunarmálið sem notast er við (á Linux) en hægt er að n
 Nánari hardware upplýsingar um [RPi zero W](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-zero-w)
 
 ---
-<!--
+
 
 ### Raspberry Pi 4 Model B
 Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minni gerðir af x86 PC kerfi. Þessi smátölva inniheldur öfluga 64-bita fjögurra kjarna örtölvu, útgang fyrir tvo skjái sem að styður upplausn allt að 4K um par af micro-HDMI tengjum sem er með innbyggðan kóðaunar búnað sem ræður við allt að 4Kp60 or er með 2GB af RAM, tveggja tíðna 2.4/5.0GHz þráðlaust net, Bluetooth 5.0, Gigabit Ethernet, USB 3.0, og PoE möguleika (með aukalega PoE HAT viðbót). Þráðlausa netið og Bluetooth er með einingar sem eru þegar vottaðar sem að gerir kleift að hanna borðið með mun minni kröfun um vottanir sem að minnkar kostnað og styttir tíma frá hönnun að markaði. Sjá nánar [Raspberry Pi 4 Tech Specs](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) og myndband(15 mín) um [Raspberry Pi 4 Model B](https://www.youtube.com/watch?v=CXCjpJasvG0)
@@ -63,7 +63,7 @@ Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minn
 * This product should not be [overclocked](https://magpi.raspberrypi.org/articles/how-to-overclock-raspberry-pi-4)
 
 ---
--->
+
 
 ### Samanburður á RaspberryPi og Arduino
 

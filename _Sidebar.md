@@ -13,5 +13,6 @@
 ### Verkefni 
 
 * [Verkefni 1](https://github.com/VESM3/IOT/blob/main/Verkefni/V1.md)
+* [Verkefni 2](https://github.com/VESM3/IOT/blob/main/Verkefni/V2.md)
 
 <br>

@@ -1,4 +1,4 @@
-**Í vinnslu**
+
 
 - [The Internet of things with ESP32](http://esp32.net/)
 - [ESP-NOW](https://dronebotworkshop.com/esp-now/) 

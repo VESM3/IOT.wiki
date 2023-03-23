@@ -2,7 +2,7 @@
 **Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta deilt og greint gögn og upplýsingar úr umhverfinu og miðlað þeim. IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði.
 
 IOT kerfi er samsett af þremur grunn hlutum:
-1. Things, sensors actuators etc.
+1. Things; sensors, actuators osfrv.
 1. Netkerfi og protocols.
 1. Platforms, öpp og þjónustur.
 

@@ -9,8 +9,6 @@ IOT kerfi er samsett af þremur grunn hlutum:
 Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/search/?q=iot&projects=all), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
 
-> [What is IoT?](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) <br>
- All the Internet of Things; [Transports](https://learn.adafruit.com/alltheiot-transports), [Protocols](https://learn.adafruit.com/alltheiot-protocols), [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
 
 <!-- [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos) -->
 
@@ -25,6 +23,9 @@ The term 'Internet of Things' was coined by Kevin Ashton in 1999, to refer to co
 IoT as a technology area is more than just devices - it includes cloud-based services that can process the sensor data, or send requests to actuators connected to IoT devices. It also includes devices that don't have or don't need Internet connectivity, often referred to as edge devices. These are devices that can process and respond to sensor data themselves, usually using AI models trained in the cloud.
 
 IoT is a fast growing technology field. It is estimated that by the end of 2020, 30 billion IoT devices were deployed and connected to the Internet. Looking to the future, it is estimated that by 2025, IoT devices will be gathering almost 80 zettabytes of data or 80 trillion gigabytes. That's a lot of data!
+
+> [What is IoT?](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) <br>
+ All the Internet of Things; [Transports](https://learn.adafruit.com/alltheiot-transports), [Protocols](https://learn.adafruit.com/alltheiot-protocols), [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
 
 ---
 

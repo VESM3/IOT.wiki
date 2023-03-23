@@ -1,26 +1,20 @@
 
-**Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim. IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði.
+**Internet hlutanna** (IoT) er samþætting tækja og hugbúnaðar tengda netinu, sem geta deilt og greint gögn og upplýsingar úr umhverfinu og miðlað þeim. IoT samskipti eru með mismunandi móti útfrá mismunandi þörfum ss. orkunotkun, fjarlægð, áreiðanleika, bandvídd og kostnaði.
 
-- Stuttar vegalengdir: WiFi, Bluetooth, Radio, mesh networks, Ethernet.
-- Langar vegalengdir: Cellular, LPWAN, Satellite.
+IOT kerfi er samsett af þremur grunn hlutum:
+1. Things, sensors actuators etc.
+1. Netkerfi og protocols.
+1. Platforms, öpp og þjónustur.
 
-#### IOT kerfi er samsett af þremur grunn hlutum:
-1. The Things, sensors actuators etc.
-1. The Network and protocols
-1. The Platforms, Apps and services
+Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/search/?q=iot&projects=all), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
-Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/howto/iot/), [IoT Adafruit](https://learn.adafruit.com/category/internet-of-things-iot) og [Hackster.io](https://www.hackster.io/projects/tags/internet+of+things)
 
-#### Nánar um IoT:
-- [What is IoT](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c)
-- [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies). 
-- All the Internet of Things [Video Series](https://www.digikey.com/en/resources/iot-resource-center/videos)
-  1. [Transports](https://learn.adafruit.com/alltheiot-transports)
-  1. [Protocols](https://learn.adafruit.com/alltheiot-protocols)
-  1. [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
+> [What is IoT?](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) <br>
+ All the Internet of Things; [Transports](https://learn.adafruit.com/alltheiot-transports), [Protocols](https://learn.adafruit.com/alltheiot-protocols, [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
+
+<!-- [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos) -->
 
 ---
-
 
 ### IoT
 The term 'Internet of Things' was coined by Kevin Ashton in 1999, to refer to connecting the Internet to the physical world via sensors. Since then, the term has been used to describe any device that interacts with the physical world around it, either by gathering data from sensors, or providing real-world interactions via actuators (devices that do something like turn on a switch or light an LED), generally connected to other devices or the Internet.
@@ -38,6 +32,11 @@ IoT is a fast growing technology field. It is estimated that by the end of 2020,
 > Data gathered from sensors and sent to the cloud is called telemetry.
 
 Telemetry is the automatic recording and transmission of data from remote or inaccessible sources to an IT system in a different location for monitoring and analysis. Telemetry data may be relayed using radio, infrared, ultrasonic, GSM, satellite or cable, depending on the application (telemetry is not only used in software development, but also in meteorology, intelligence, medicine, and other fields). [What Is Telemetry? How Telemetry Works](https://stackify.com/telemetry-tutorial/)
+
+- Stuttar vegalengdir: WiFi, Bluetooth, Radio, mesh networks, Ethernet.
+- Langar vegalengdir: Cellular, LPWAN (LoRa), Satellite.
+
+> [Types of IoT connectivity](https://www.digiteum.com/internet-of-things-connectivity-technologies). 
 
 ---
 

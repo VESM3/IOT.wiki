@@ -10,7 +10,7 @@ Dæmi um IoT verkefni; [Instructables IOT](https://www.instructables.com/search/
 
 
 > [What is IoT?](https://medium.com/@salmenzouari/what-is-internet-of-things-iot-absolute-beginners-5e1cd2817d4c) <br>
- All the Internet of Things; [Transports](https://learn.adafruit.com/alltheiot-transports), [Protocols](https://learn.adafruit.com/alltheiot-protocols, [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
+ All the Internet of Things; [Transports](https://learn.adafruit.com/alltheiot-transports), [Protocols](https://learn.adafruit.com/alltheiot-protocols), [Services](https://learn.adafruit.com/all-the-internet-of-things-episode-three-services)
 
 <!-- [myndbönd](https://www.digikey.com/en/resources/iot-resource-center/videos) -->
 

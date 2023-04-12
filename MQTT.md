@@ -1,4 +1,4 @@
-### Message Queueing Telemetry Transport ([MQTT](https://mqtt.org/))
+### Message Queueing Telemetry Transport (MQTT)
 
 - The standard for IoT messaging and M2M.
 - small code footprint an minimal network bandwith
@@ -7,8 +7,9 @@
 
 **MQTT** is a Client-Server publish/subscribe messaging transport protocol. It is light weight, open, simple, and designed so as to be easy to implement. These characteristics make it ideal for use in many situations, including constrained environments such as for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts where a small code footprint is required and/or network bandwidth is at a premium. 
 
-- [IoT Protocols](https://learn.adafruit.com/alltheiot-protocols).
+- [MQTT.org](https://mqtt.org/)
 - [MQTT Wikipedia](https://en.wikipedia.org/wiki/MQTT) 
+- [IoT Protocols](https://learn.adafruit.com/alltheiot-protocols)
 - [MQTT vs. HTTP: which one is the best for IoT?](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
 
 ---

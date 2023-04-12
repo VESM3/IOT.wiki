@@ -19,17 +19,6 @@ MQTT is a Client-Server publish/subscribe messaging transport protocol. It is li
 
 ---
 
-### IoT devices and MQTT
-
-From gathering measurements (data) from the sensors connected to the device to the cloud (telemetry), to sending messages to control the **actuators**. IoT devices typically connect to a single **cloud IoT service** using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
-
-MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. It is the most popular communication protocol for IoT devices. Others protocols include HTTP/HTTPS.
-
-- [IoT Protocols (HTTP REST, MQTT)](https://learn.adafruit.com/alltheiot-protocols)
-- [MQTT vs HTTP](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
-
----
-
 #### MQTT ferlið
 
 1. Client býr til tengingu við MQTT Broker.

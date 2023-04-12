@@ -9,7 +9,7 @@
 
 - [MQTT.org](https://mqtt.org/)
 - [IoT Protocols (HTTP REST, MQTT)](https://learn.adafruit.com/alltheiot-protocols)
-- [MQTT vs. HTTP: which one is the best for IoT?](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
+- [MQTT vs HTTP](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
 
 ---
 

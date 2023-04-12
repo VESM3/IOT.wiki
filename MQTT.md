@@ -9,8 +9,6 @@
 
 - [MQTT.org](https://mqtt.org/)
 - [MQTT Essentials](https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd) (myndbönd)
-- [IoT Protocols (HTTP REST, MQTT)](https://learn.adafruit.com/alltheiot-protocols)
-- [MQTT vs HTTP](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
 
 ---
 
@@ -20,6 +18,8 @@ From gathering measurements (data) from the sensors connected to the device to t
 
 MQTT is a communication protocols IoT devices can use to connect to the cloud, and the types of data they might send or receive. It is the most popular communication protocol for IoT devices. Others protocols include HTTP/HTTPS.
 
+- [IoT Protocols (HTTP REST, MQTT)](https://learn.adafruit.com/alltheiot-protocols)
+- [MQTT vs HTTP](https://medium.com/mqtt-buddy/mqtt-vs-http-which-one-is-the-best-for-iot-c868169b3105)
 
 ---
 

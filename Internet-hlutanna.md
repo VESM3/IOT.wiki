@@ -48,7 +48,7 @@ Machine to machine [(M2M)](https://en.wikipedia.org/wiki/Machine_to_machine) is 
 
 ---
 
-### IoT devices and MQTT
+### IoT Protocols
 
 From gathering measurements (data) from the sensors connected to the device to the cloud (telemetry), to sending messages to control the **actuators**. IoT devices typically connect to a single **cloud IoT service** using a standard communication protocol, and that service is connected to the rest of your IoT application, from AI services to make smart decisions around your data, to web apps for control or reporting. 
 

@@ -1,7 +1,7 @@
 ### Message Queueing Telemetry Transport (MQTT)
 
 
-MQTT is a Client-Server publish/subscribe messaging transport protocol. It is light weight, open, simple, and designed so as to be easy to implement. These characteristics make it ideal for use in many situations, including constrained environments such as for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts where a small code footprint is required and/or network bandwidth is at a premium. [MQTT.org](https://mqtt.org/) and [MQTT Essentials](https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd).
+MQTT is a Client-Server publish/subscribe messaging transport protocol. It is light weight, open, simple, and designed so as to be easy to implement. These characteristics make it ideal for use in many situations, including constrained environments such as for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts where a small code footprint is required and/or network bandwidth is at a premium, [MQTT.org](https://mqtt.org/).
 
 - The standard for IoT messaging and M2M.
 - small code footprint an minimal network bandwith
@@ -13,6 +13,9 @@ MQTT is a Client-Server publish/subscribe messaging transport protocol. It is li
 - Messages are routed using named topics (rather than being sent directly to an individual client).
 - A client can publish to a topic.
 - Any clients that subscribe to that topic will receive the message.
+
+
+> [MQTT Essentials](https://www.youtube.com/playlist?list=PLRkdoPznE1EMXLW6XoYLGd4uUaB6wB0wd).
 
 ---
 

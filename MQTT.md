@@ -19,16 +19,12 @@ MQTT is a Client-Server publish/subscribe messaging transport protocol. It is li
 
 ---
 
-#### MQTT ferlið
+#### Components in a MQTT Communication System
+In the MQTT communication system contains 3 components with specific roles and objectives:
 
-1. Client býr til tengingu við MQTT Broker.
-2. Client sendir gögn (telemetry) t.d. með JSON sniðmáti til MQTT broker (Publish).
-3. Server/app (Subscribe): 
-     - hlustar eftir topic á MQTT Broker. (Subscribe to all or some telemetry)
-     - getur notað þessi telemetry gögn og tekið frekari ákvarðanir (process data).
-     - getur sent skilaboð eða skipun á actuators (Publish commands).
-4. Actuator: Tekur við skilaboðum oftast skipunum (Subscribe to commands).
-
+1. **Publisher** who generate and send data to the MQTT broker. In case of a smart home the publisher could be a weather station which sends temperature and humidity every 5 minutes to the broker.
+1. **Broker** which is like a server to collect the messages from all publishers, save the data and distribute the data messages to the right subscribers.
+1. **Subscriber** is a component which subscribes to a certain kind of messages coming from publishers. A subscriber in the smart home use case could be a monitor or panel which shows the different temperatures and/or humidity of the home and outside.
 
 #### Topics
 - Topics can have a hierarchy

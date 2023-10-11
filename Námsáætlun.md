@@ -47,8 +47,8 @@
    1. ESP-NOW (M2M samskipti).
 1. V3: 15%  (1 x vika) **Öryggiskerfi** 
    1. ESP32-CAM/Picam, PIR.
-   1. Vefþjónustur, IFTTT myndgreining. 
-1. V4: 15%  (1,5 x vika) **?**
+   1. Vefþjónustur, IFTTT, andlitsgreining. 
+1. V4: 15%  (1,5 x vika) **Ljósasýning með hljóðstýringu (Alexa)**
    1. Interface with Raspberry Pi.
    1. MQTT (IoT protocol). 
 1. V5: 35% (3 x vika)  

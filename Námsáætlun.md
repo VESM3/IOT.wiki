@@ -5,7 +5,7 @@
 
 
 
-### Vikuáætlun (hópur 1, Geir kennari)
+#### Vikuáætlun (hópur 1, Geir kennari)
 
 | Vika | Mánudagur (4x50 mín) |  Miðvikudagur (4x50 mín) |
 | --- | --- | --- | 
@@ -21,7 +21,7 @@
 
 ---
 
-### Vikuáætlun (hópur 2, Gunnar kennari)
+#### Vikuáætlun (hópur 2, Gunnar kennari)
 
 | Vika | Miðvikuudagur (4x50 mín) |  Föstudagur (4x50 mín) |
 | --- | --- | --- | 
@@ -37,7 +37,7 @@
 
 ---
 
-### Verkefnin:
+#### Verkefnin:
 
 1. V1: 15%  (1 x vika) **Tímaskráningarkerfi**
    1. Interface with ESP32, MicroPython og GPIO.

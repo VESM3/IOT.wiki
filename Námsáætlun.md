@@ -1,9 +1,9 @@
 
 
 
+[Námsáætlun](https://github.com/VESM3/IOT/blob/main/N%C3%A1ms%C3%A1%C3%A6tlun%20haust%202023%20-%20sp%C3%B6nn2%20VESM2v%C3%9E05CU.pdf) (pdf)
 
-
-
+---
 
 #### Vikuáætlun (hópur 1, Geir kennari)
 

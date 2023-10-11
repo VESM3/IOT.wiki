@@ -5,7 +5,7 @@
 
 ---
 
-#### Vikuáætlun (hópur 1, Geir kennari)
+#### Vikuáætlun (hópur 1, Geir)
 
 | Vika | Mánudagur (4x50 mín) |  Miðvikudagur (4x50 mín) |
 | --- | --- | --- | 
@@ -21,7 +21,7 @@
 
 ---
 
-#### Vikuáætlun (hópur 2, Gunnar kennari)
+#### Vikuáætlun (hópur 2, Gunnar)
 
 | Vika | Miðvikudagur (4x50 mín) |  Föstudagur (4x50 mín) |
 | --- | --- | --- | 

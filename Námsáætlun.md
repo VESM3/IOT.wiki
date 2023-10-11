@@ -23,7 +23,7 @@
 
 #### Vikuáætlun (hópur 2, Gunnar kennari)
 
-| Vika | Miðvikuudagur (4x50 mín) |  Föstudagur (4x50 mín) |
+| Vika | Miðvikudagur (4x50 mín) |  Föstudagur (4x50 mín) |
 | --- | --- | --- | 
 | 19.10 - 20.10 | x | ESP32 & MicroPython (V1) |  
 | 23.10 - 29.10 | RFID/NFC, OLED, NPT (V1) | HTTP, wifi & server (V2) |  

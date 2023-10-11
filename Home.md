@@ -34,5 +34,4 @@ Að nemandi nýti sér þá þekkingu og leikni sem hann öðlast til að:
 * smíða einfalda e. IoT frumgerð 
 
 
-Dæmi um verkefni í áfanganum: https://learn.adafruit.com/category/internet-of-things-iot
 

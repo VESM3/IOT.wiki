@@ -1,8 +1,8 @@
-# Verksmiðja III - Internet hlutanna
+## Verksmiðja III - Internet hlutanna
 
 Viðfangsefni áfangans er internet hlutanna (e.IoT) sem er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim. Farið er í hlutverk og samskipti mismunandi tækja sem eru tengd saman á netinu. Unnið er með inntak frá tækjum og skynjurum, stýrikerfi, forritun, úttak og framsetningu gagna. Áfanginn er verkefnadrifinn og fást nemendur við hönnun og e. IoT frumgerðasmíð þar sem ýmis tæki og tól eru notuð. 
 
-## Þekkingarmarkmið
+### Þekkingarmarkmið
 Að nemandi öðlist þekkingu og skilning á
 
 * grunnuppbyggingu og virkni innfelldra kerfa (t.d. Raspberry Pi) 
@@ -13,7 +13,7 @@ Að nemandi öðlist þekkingu og skilning á
 * hönnunaferli frumgerðar
 
 
-## Leiknimarkmið:
+### Leiknimarkmið:
 Að nemandi geti
 
 * sett upp og unnið með innfellt kerfi (t.d. Raspberry Pi)
@@ -26,7 +26,7 @@ Að nemandi geti
 * notað ýmis tól og tæki til e. IoT frumgerðasmíði 
 
 
-## Hæfnimarkmið:
+### Hæfnimarkmið:
 Að nemandi nýti sér þá þekkingu og leikni sem hann öðlast til að:
 
 * tengja saman mismunandi tæki og búnað yfir netið

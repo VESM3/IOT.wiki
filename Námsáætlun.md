@@ -42,7 +42,7 @@
 1. V1: 15%  (1 x vika) **Tímaskráningarkerfi**
    1. Interface with ESP32, MicroPython og GPIO.
    1. RFID/NFC, OLED, NPT. 
-1. V2: 15%  (1 x vika)  **Veðurmælir eða Plant health**
+1. V2: 15%  (1 x vika)  **Plant health**
    1. HTTP protocol: Wifi, Vefþjónn, HTTP Request Clients.
    1. ESP-NOW (M2M samskipti).
 1. V3: 15%  (1 x vika) **Öryggiskerfi** 

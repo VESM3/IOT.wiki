@@ -25,14 +25,32 @@
 
 | Vika | Miðvikuudagur (4x50 mín) |  Föstudagur (4x50 mín) |
 | --- | --- | --- | 
-| 19.10 - 20.10 | x | Interface with ESP32 & MicroPython |  
-| 23.10 - 29.10 | RFID/NFC, OLED, NPT | HTTP protocol, wifi & server |  
-| 30.10 - 05.11 | ESP-NOW | ESP32-CAM, PIR | 
-| 06.11 - 12.11 | Vefþjónustur | Interface with Raspberry Pi | 
-| 13.11 - 17.11 | MQTT | MQTT | 
+| 19.10 - 20.10 | x | Interface with ESP32 & MicroPython (V1) |  
+| 23.10 - 29.10 | RFID/NFC, OLED, NPT (V1) | HTTP protocol, wifi & server (V2) |  
+| 30.10 - 05.11 | ESP-NOW (V2) | ESP32-CAM, PIR (V3) | 
+| 06.11 - 12.11 | Vefþjónustur (V3) | Interface with Raspberry Pi (V4) | 
+| 13.11 - 17.11 | MQTT (V4) | MQTT (V4) | 
 | 20.11 - 24.11 | Lokaverkefni | Lokaverkefni | 
 | 27.11 - 03.12 | Lokaverkefni | Lokaverkefni | 
 | 04.12 - 10.12 | Lokaverkefni | Lokaverkefni | 
 | 11.12 - 13.12 | Lokaverkefni | x | 
 
+---
+
+### Verkefnin:
+
+1. V1: 15%  (1 x vika) **Tímaskráningarkerfi**
+   1. Interface with ESP32, MicroPython og GPIO.
+   1. RFID/NFC, OLED, NPT. 
+1. V2: 15%  (1 x vika)  **Veðurmælir**
+   1. HTTP protocol: Wifi, Vefþjónn, HTTP Request Clients.
+   1. ESP-NOW (M2M samskipti).
+1. V3: 15%  (1 x vika) **Öryggiskerfi** 
+   1. ESP32-CAM/Picam, PIR.
+   1. Vefþjónustur, IFTTT myndgreining. 
+1. V4: 15%  (1,5 x vika) **Plöntuplanta?**
+   1. Interface with Raspberry Pi.
+   1. MQTT (IoT protocol). 
+1. V5: 35% (3 x vika)
+   1. Lokaverkefni (hópverkefni, 3 saman). 
 

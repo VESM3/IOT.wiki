@@ -26,11 +26,11 @@
 | Vika | Miðvikudagur (4x50 mín) |  Föstudagur (4x50 mín) |
 | --- | --- | --- | 
 | 19.10 - 20.10 | x | ESP32 & MicroPython (V1) |  
-| 23.10 - 29.10 | RFID/NFC, OLED, NPT (V1) | HTTP, wifi & server (V2) |  
-| 30.10 - 05.11 | ESP-NOW (V2) | ESP32-CAM, PIR (V3) | 
-| 06.11 - 12.11 | Vefþjónustur (V3) | Raspberry Pi (V4) | 
-| 13.11 - 17.11 | MQTT (V4) | MQTT (V4) | 
-| 20.11 - 24.11 | Lokaverkefni | Lokaverkefni | 
+| 23.10 - 29.10 | RFID/NFC, OLED, NPT (V1) | V1 |  
+| 30.10 - 05.11 | HTTP, wifi & server (V2) | ESP-NOW (V2) | 
+| 06.11 - 12.11 | V2 | ESP32-CAM, PIR (V3) | 
+| 13.11 - 17.11 | Vefþjónustur (V3) | Raspberry Pi (V4) | 
+| 20.11 - 24.11 | MQTT (V4) |  MQTT (V4) | 
 | 27.11 - 03.12 | Lokaverkefni | Lokaverkefni | 
 | 04.12 - 10.12 | Lokaverkefni | Lokaverkefni | 
 | 11.12 - 13.12 | Lokaverkefni | x | 

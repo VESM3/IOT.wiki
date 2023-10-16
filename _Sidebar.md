@@ -1,6 +1,5 @@
 ### Efnisyfirlit
 
-1. [Námsáætlun](https://github.com/VESM3/IOT/wiki/N%C3%A1ms%C3%A1%C3%A6tlun) 
 1. [ESP32](https://github.com/VESM3/IOT/wiki/ESP32) _Þarf að uppfæra_
 1. Raspberry Pi 
    1. [RPi Hardware](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)

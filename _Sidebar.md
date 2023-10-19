@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-1. [ESP32](https://github.com/VESM3/IOT/wiki/ESP32) _í vinnslu_
+1. [ESP32](https://github.com/VESM3/IOT/wiki/ESP32) 
 1. Raspberry Pi 
    1. [RPi Hardware](https://github.com/VESM3/IOT/wiki/Raspberry-Pi)
    1. [RPi Stýrikerfi](https://github.com/VESM3/IOT/wiki/St%C3%BDrikerfi)

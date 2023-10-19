@@ -56,8 +56,8 @@ In the MQTT communication system contains 3 components with specific roles and o
 #### MQTT Tutorials
 
 - [IoT for beginners: MQTT](https://github.com/microsoft/IoT-For-Beginners/blob/main/1-getting-started/lessons/4-connect-internet/README.md#introduction) 
-- [Send data from ESP8266 or ESP32 to Raspberry Pi via MQTT](https://diyi0t.com/microcontroller-to-raspberry-pi-wifi-mqtt-communication/)
 
 <!-- 
+- [Send data from ESP8266 or ESP32 to Raspberry Pi via MQTT](https://diyi0t.com/microcontroller-to-raspberry-pi-wifi-mqtt-communication/)
 - [The Easy-to-understand Guide to MQTT Protocol](https://www.emqx.com/en/mqtt)
 -->

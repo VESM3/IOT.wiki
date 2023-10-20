@@ -2,6 +2,7 @@
 - [Uppsetning á ESP](https://github.com/VESM2VT/ESP32/blob/main/verkefni/Timaverkefni0.md)
 - [Stafræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/digital.md)
 - [Hliðræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/analog.md)
+- [Tutorial bók frá framleiðanda (pdf)](https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board/blob/main/Python/Python_Tutorial.pdf)
 
 ---
 

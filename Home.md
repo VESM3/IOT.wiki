@@ -2,6 +2,8 @@
 
 Viðfangsefni áfangans er internet hlutanna (e.IoT) sem er samþætting tækja og hugbúnaðar tengda netinu, sem geta greint gögn og upplýsingar úr umhverfinu og miðlað þeim. Farið er í hlutverk og samskipti mismunandi tækja sem eru tengd saman á netinu. Unnið er með inntak frá tækjum og skynjurum, stýrikerfi, forritun, úttak og framsetningu gagna. Áfanginn er verkefnadrifinn og fást nemendur við hönnun og e. IoT frumgerðasmíð þar sem ýmis tæki og tól eru notuð. 
 
+> [nemendaverkefni](https://github.com/Verksmidja).
+
 ### Þekkingarmarkmið
 Að nemandi öðlist þekkingu og skilning á
 

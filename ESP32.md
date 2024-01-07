@@ -1,5 +1,5 @@
 
-- [Uppsetning á ESP](https://github.com/VESM2VT/ESP32/blob/main/verkefni/Timaverkefni0.md)
+- [Uppsetning á ESP](https://github.com/VESM1VS/AFANGI/blob/main/Kennsluefni/ESP_Uppsetning.md)
 - [Stafræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/digital.md)
 - [Hliðræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/analog.md)
 - [MicroPython: An Intro to Programming Hardware in Python](https://realpython.com/micropython/)

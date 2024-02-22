@@ -3,7 +3,7 @@
 - [Stafræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/digital.md)
 - [Hliðræn gildi](https://github.com/VESM2VT/ESP32/blob/main/kennsluefni/analog.md)
 
-> ítarefni: [Tutorial bók frá framleiðanda (pdf)](https://github.com/VESM3/IOT/blob/main/Efni/Python_Tutorial_framleidandi.pdf)
+> _ítarefni: [Tutorial bók frá framleiðanda (pdf)](https://github.com/VESM3/IOT/blob/main/Efni/Python_Tutorial_framleidandi.pdf
 
 
 ---

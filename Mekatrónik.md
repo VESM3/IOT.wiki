@@ -1,7 +1,5 @@
 Tilgangur þessa hluta er að fá sýn á vélfræði eins og hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
-Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). Eitt skemmtilegt dæmi um þetta er [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8).
-
 ---
 
 ### Mótorar 
@@ -31,6 +29,8 @@ No matter how complex a machine may be, it will still be based on simple mechani
 ---
 
 ### Animatronics
+
+Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). Eitt skemmtilegt dæmi um þetta er [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8).
 
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here is an example of [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 

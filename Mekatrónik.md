@@ -35,7 +35,7 @@ No matter how complex a machine may be, it will still be based on simple mechani
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here is an example of [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 
 
-Hér er sýnt hvernig hægt er að vinna með PVC rör og einn mótor til að gera búk hreyfingar:
+### Hér er sýnt hvernig hægt er að vinna með PVC rör og einn mótor til að gera búk hreyfingar:
 
 - Samantekt hjá [Steve Koci](https://youtu.be/mDxZNeLr8nI).
 - Snúningur (hægri/vinstri): [Watchman](https://www.spiderhillpropworks.com/Animated-Watchman-Complete-Kit_p_32.html) og [sitjandi](https://www.youtube.com/watch?v=wxkXeRpMUpY&ab_channel=FrightProps)

@@ -51,6 +51,7 @@ In the MQTT communication system contains 3 components with specific roles and o
 #### on_message handler  
 - If you write code that listens to multiple topics, you can get the topic that the message was sent to from the message object passed to the handler function.
 
+---
 
 > [Hackaday MQTT](https://hackaday.com/tag/mqtt/)
 

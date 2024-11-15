@@ -13,7 +13,7 @@
    - [118 RPM HD Premium Planetary Gear Motor (stóri)](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
    - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
 
-> Hvernig við breytum snúningshreyfingu rafmagnsmótors í hreyfingu sem við þurfum hverju sinni (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
+> Hvernig við breytum snúningshreyfingu smótors í hreyfingu sem við þurfum (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
 <!--
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 

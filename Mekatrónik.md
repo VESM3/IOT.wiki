@@ -34,7 +34,9 @@ No matter how complex a machine may be, it will still be based on simple mechani
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) eru vélrænar brúður sem eru oft notaðar sem fígúrur í myndum, Halloween og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er lítið dæmi af [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 
 
-### Hér er sýnt hvernig hægt er að vinna með PVC rör og einn mótor til að gera búkhreyfingar:
+#### Búkhreyfingar
+
+Hér er sýnt hvernig hægt er að vinna með PVC rör og dc mótor til að gera búkhreyfingar
 
 - Samantekt hjá [Steve Koci](https://youtu.be/mDxZNeLr8nI).
 - Snúningur (hægri/vinstri): [Watchman](https://www.spiderhillpropworks.com/Animated-Watchman-Complete-Kit_p_32.html) og [sitjandi](https://www.youtube.com/watch?v=wxkXeRpMUpY&ab_channel=FrightProps)

@@ -31,7 +31,7 @@ No matter how complex a machine may be, it will still be based on simple mechani
 
 Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). Eitt skemmtilegt dæmi um þetta er [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8).
 
-[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) refers to mechatronic puppets. They are a modern variant of the automaton and are often used for the portrayal of characters in films, Halloween and in [theme park](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids) attractions. Here is an example of [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
+[Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) eru vélrænar brúður sem eru oft notaðar sem fígúrur í myndum, Halloween og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er lítið dæmi af [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 
 
 ### Hér er sýnt hvernig hægt er að vinna með PVC rör og einn mótor til að gera búkhreyfingar:

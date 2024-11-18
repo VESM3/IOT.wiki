@@ -5,6 +5,7 @@ Raspberry Pi styður mismunadi útgáfur af Linux; Raspberry Pi OS (áður kalla
 - [Raspberry Pi OS Documentation](https://www.raspberrypi.com/documentation/computers/os.html)
 - [Stillingar á Pi OS (config)](https://www.raspberrypi.org/documentation/configuration/)
 
+> leiðbeiningar haust 2024: [Raspberry Pi uppsetning og stilling á stýrikerfi](https://github.com/VESM3/IOT/blob/main/Efni/h23_RPi_uppsetning.md#raspberry-pi-uppsetning-og-stilling-%C3%A1-st%C3%BDrikerfi)
 
 ---
 

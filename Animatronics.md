@@ -1,15 +1,3 @@
-<!--
-In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 
-No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
-
-- [Basic mechanism](https://www.robives.com/mechanism/)
-- [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
-- [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
--->
-
-
-## Animatronics
-
 Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). Eitt skemmtilegt dæmi um þetta er [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8).
 
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) eru vélrænar brúður sem eru oft notaðar sem fígúrur í myndum, Halloween og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er lítið dæmi af [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
@@ -47,6 +35,15 @@ Hér er sýnt hvernig hægt er að vinna með PVC rör og dc mótor til að gera
 <!-- 
 - [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [teikningar og mælingar](http://devilschariot.blogspot.com/)
 - [How To Scissor Prop part 1](https://www.youtube.com/watch?v=z1G8xuvyhHk&ab_channel=deoblo85),  [scissor part 2](https://www.youtube.com/watch?v=dj2RxPFyLcM&ab_channel=deoblo85), [Zombie clown prop with scissor](https://www.youtube.com/watch?v=Cjkal0K9-PI&ab_channel=deoblo85)
+-->
+
+<!--
+In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 
+No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
+
+- [Basic mechanism](https://www.robives.com/mechanism/)
+- [Mechanisms (youtube)](https://www.youtube.com/playlist?list=PLhoXNQqrCmEfAaTf0AfQ1Ztxmz2DoZiCk)
+- [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
 -->
 
 <!--

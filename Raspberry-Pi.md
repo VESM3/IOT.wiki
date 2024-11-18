@@ -6,7 +6,9 @@ Python er aðalforritunarmálið sem notast er við (á Linux) en hægt er að n
 
 ---
 
-### Raspberry Pi Zero W
+<details>
+<summary>Raspberry Pi Zero W</summary>
+<br>
 
 - Dimensions: 65mm × 30mm × 5mm
 - SoC: Broadcom BCM2835
@@ -26,10 +28,13 @@ Python er aðalforritunarmálið sem notast er við (á Linux) en hægt er að n
 
 Nánari hardware upplýsingar um [RPi zero W](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#raspberry-pi-zero-w)
 
----
+</details>
+
+<details>
+<summary>Raspberry Pi 4 Model B</summary>
+<br>
 
 
-### Raspberry Pi 4 Model B
 Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minni gerðir af x86 PC kerfi. Þessi smátölva inniheldur öfluga 64-bita fjögurra kjarna örtölvu, útgang fyrir tvo skjái sem að styður upplausn allt að 4K um par af micro-HDMI tengjum sem er með innbyggðan kóðaunar búnað sem ræður við allt að 4Kp60 or er með 2GB af RAM, tveggja tíðna 2.4/5.0GHz þráðlaust net, Bluetooth 5.0, Gigabit Ethernet, USB 3.0, og PoE möguleika (með aukalega PoE HAT viðbót). Þráðlausa netið og Bluetooth er með einingar sem eru þegar vottaðar sem að gerir kleift að hanna borðið með mun minni kröfun um vottanir sem að minnkar kostnað og styttir tíma frá hönnun að markaði. Sjá nánar [Raspberry Pi 4 Tech Specs](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/specifications/) og myndband(15 mín) um [Raspberry Pi 4 Model B](https://www.youtube.com/watch?v=CXCjpJasvG0)
 
 
@@ -57,7 +62,7 @@ Raspberry Pi 4 Model B er með svipuð afköst borðtölvu samanborið við minn
 * This product should be operated in a well-ventilated environment.
 * Avoid handling the printed circuit board whilst it is powered and only handle by the edges to minimise the risk of electrostatic discharge damage
 
----
+</details>
 
 <!--
 

@@ -1,20 +1,3 @@
-## Mótorar 
-
-**Servos:**
-   - [SG90](https://lastminuteengineers.com/servo-motor-arduino-tutorial/)
-   - MG90 
-   - [MG995](https://www.electronicoscaldas.com/datasheet/MG995_Tower-Pro.pdf) _120 gráður_
-   - [Servo tester](https://www.youtube.com/watch?v=--bpb485i1Q) og [hér](https://www.allelectronics.com/item/str-110/servo-tester/1.html)
-   - [PCA9685 16-Channel Servo Driver](https://dronebotworkshop.com/servo-motors-with-arduino/#PCA9685_Servo_Driver_Board)
-
-**DC mótorar:**
-   - [6V Hobby DC mótor](https://www.robotshop.com/media/files/pdf/datasheet-711.pdf)
-   - [170 RPM Econ Gear Motor (litli)](https://www.servocity.com/170-rpm-econ-gear-motor/)
-   - [118 RPM HD Premium Planetary Gear Motor (stóri)](https://www.servocity.com/118-rpm-hd-premium-planetary-gear-motor/)
-   - [L298N DC Motor Driver](https://lastminuteengineers.com/l298n-dc-stepper-driver-arduino-tutorial/)
-
-> Hvernig við breytum snúningshreyfingu smótors í hreyfingu sem við þurfum (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
-
 <!--
 In order to design and make [automata](https://en.wikipedia.org/wiki/Automaton) it is important to understand how different mechanisms work. 
 No matter how complex a machine may be, it will still be based on simple mechanical principles. All automata make use of one or more mechanisms. You can make just about any machine or automata with 6 [simple machines](https://en.wikipedia.org/wiki/Simple_machine), either using one or a combination of them. A popular and fun example is the [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8). 
@@ -24,7 +7,6 @@ No matter how complex a machine may be, it will still be based on simple mechani
 - [Making Things Move (chapter 1)](https://github.com/VESM1VS/Efni/blob/main/Kennsluefni/making_things_move.pdf)
 -->
 
----
 
 ## Animatronics
 
@@ -48,6 +30,10 @@ Hér er sýnt hvernig hægt er að vinna með PVC rör og dc mótor til að gera
 - Ruggandi (upp/niður): [Rockin Corpse](https://www.youtube.com/watch?v=x_cv7uOKOZo&ab_channel=deoblo85)
 - Ruggandi (fram og aftur) og snúa haus: [The Watcher Prop](https://www.youtube.com/watch?v=M9avbEOjebE&ab_channel=deoblo85)
 - Að hræra í pott: [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [leiðbeiningar](http://devilschariot.blogspot.com/)
+
+
+> Hvernig við breytum snúningshreyfingu smótors í hreyfingu sem við þurfum (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
+
 
 <!--
 - _Fram og aftur (skæri): [Zombie clown](https://www.youtube.com/watch?v=Cjkal0K9-PI&ab_channel=deoblo85) , [part 1 ](https://www.youtube.com/watch?v=z1G8xuvyhHk&ab_channel=deoblo85) , [part 2](https://www.youtube.com/watch?v=dj2RxPFyLcM&ab_channel=deoblo85)_

@@ -20,7 +20,7 @@ Hér er sýnt hvernig hægt er að vinna með PVC rör og dc mótor til að gera
 - Að hræra í pott: [Cauldron creep](https://www.youtube.com/watch?v=4t6pAuB6jDY), [leiðbeiningar](http://devilschariot.blogspot.com/)
 
 
-> Hvernig við breytum snúningshreyfingu smótors í hreyfingu sem við þurfum (t.d. línuleg), [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
+> [Motors and Motion](https://www.instructables.com/Motors-and-Motion/).
 
 
 <!--

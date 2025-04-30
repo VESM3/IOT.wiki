@@ -8,9 +8,9 @@
 Dæmi um [RFID verkefni](https://www.instructables.com/search/?q=rfid&projects=all) 
 
 
-#### RFID og ESP32-S3
+#### RC522 RFID og ESP32-S3
 
-Kynntu þér SPI samskipti með því að lesa þessa [grein](https://www.circuitbasics.com/basics-of-the-spi-communication-protocol) og/eða horfa á þetta [myndband](https://www.youtube.com/watch?v=ldRkXTBw9_o) og lestu þér til um [RC522 RFID](https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/). 
+Lestu þér til um [RC522 RFID](https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/). 
 
 1. Tengdu svo RC522 RFID við ESP32-S3 á brauðbretti samkvæmt þessari [mynd](https://raw.githubusercontent.com/VESM3/IOT/main/Myndir/verkefni_1_3_rfid_tenging.png): 
 1. Settu svo inn eftirfarandi kóða (þú finnur mfrc522 klasasafnið [hér](https://github.com/cefn/micropython-mfrc522/blob/master/mfrc522.py)):
@@ -44,6 +44,7 @@ Kynntu þér SPI samskipti með því að lesa þessa [grein](https://www.circui
                     print(kortanumer)
      ```
 
+> Kynntu þér SPI samskipti með því að lesa þessa [grein](https://www.circuitbasics.com/basics-of-the-spi-communication-protocol) og/eða horfa á þetta [myndband](https://www.youtube.com/watch?v=ldRkXTBw9_o) og 
 ---
 
 ### NFC

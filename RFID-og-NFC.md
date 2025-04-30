@@ -8,7 +8,7 @@
 Dæmi um [RFID verkefni](https://www.instructables.com/search/?q=rfid&projects=all) 
 
 
-#### RC522 RFID og ESP32-S3
+### RC522 RFID og ESP32-S3
 
 Lestu þér til um [RC522 RFID](https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/). 
 

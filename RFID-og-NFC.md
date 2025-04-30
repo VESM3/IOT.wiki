@@ -7,6 +7,43 @@
 
 Dæmi um [RFID verkefni](https://www.instructables.com/search/?q=rfid&projects=all) 
 
+
+#### RFID og ESP32-S3
+
+Kynntu þér SPI samskipti með því að lesa þessa [grein](https://www.circuitbasics.com/basics-of-the-spi-communication-protocol) og/eða horfa á þetta [myndband](https://www.youtube.com/watch?v=ldRkXTBw9_o) og lestu þér til um [RC522 RFID](https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/). 
+
+1. Tengdu svo RC522 RFID við ESP32-S3 á brauðbretti samkvæmt þessari [mynd](https://raw.githubusercontent.com/VESM3/IOT/main/Myndir/verkefni_1_3_rfid_tenging.png): 
+1. Settu svo inn eftirfarandi kóða (þú finnur mfrc522 klasasafnið [hér](https://github.com/cefn/micropython-mfrc522/blob/master/mfrc522.py)):
+     ```python
+     from mfrc522 import MFRC522
+     from machine import Pin, SoftSPI
+
+     sck = Pin(3) 
+     mosi = Pin(7)
+     miso = Pin(5) # algeng önnur nöfn: SCL og TX
+     rst = 4
+     nss = 9 # algeng önnur nöfn: SS, SDA, CS og RX
+
+     # Búa til og virkja SPI tenginguna
+     spi = SoftSPI(baudrate=100000, polarity=0, phase=0, sck=sck, mosi=mosi, miso=miso)
+     spi.init()
+
+     # Búa til tilvik af RFID lesarann og tengjast honum með SPI
+     rfid_lesari = MFRC522(spi=spi, gpioRst=rst, gpioCs=nss)
+
+     print("Skannaðu kort!")
+
+     while True:
+          (stada, korta_tegund) = rfid_lesari.request(rfid_lesari.REQIDL)
+          if stada == rfid_lesari.OK: # ef eitthvað er til að lesa
+               (stada, kortastrengur) = rfid_lesari.anticoll()
+               if stada == rfid_lesari.OK:
+                    # kortanúmerið er í bytearray og því gott að 
+                    # breyta því í heiltölu áður en unnið er með það
+                    kortanumer = int.from_bytes(kortastrengur, "big")
+                    print(kortanumer)
+     ```
+
 ---
 
 ### NFC

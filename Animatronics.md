@@ -1,4 +1,6 @@
+<!--
 Þegar kemur að hönnun og smíði sjálfvirkar vélar, [automata](https://en.wikipedia.org/wiki/Automaton) þá er mikilvægt að skilja hvernig mismunandi mekanismi virkar. Alla vélar einfaldar og flóknar byggja á einni eða samsettningu af sex einföldum vélum, [simple machines](https://en.wikipedia.org/wiki/Simple_machine). Eitt skemmtilegt dæmi um þetta er [Rube Goldberg machine](https://www.youtube.com/watch?v=RBOqfLVCDv8).
+-->
 
 [Animatronics](https://en.wikipedia.org/wiki/Animatronics) (animation + electronics) eru vélrænar brúður sem eru oft notaðar sem fígúrur í myndum, Halloween og [skemmtigörðum](https://www.youtube.com/watch?v=mQETiT-SjmY&ab_channel=TPMvids). Hér er lítið dæmi af [DIY Servo Animatronic Parrot](https://www.servomagazine.com/magazine/article/june2015_Koci).
 
